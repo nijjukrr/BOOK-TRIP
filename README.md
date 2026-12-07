@@ -39,5 +39,9 @@
 3. **Open `index.html`:**
    Simply open the `index.html` file in your preferred web browser. No complex build tools or local servers are required!
 
+## Booking demo notes
+
+The booking flow is a frontend demonstration. A generated success ticket is not a confirmed travel reservation. Do not enter sensitive payment or personal information when testing the demo.
+
 ---
 *Created as a freelance booking platform project.*
